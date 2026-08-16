@@ -18,5 +18,5 @@ an attempt.
 ## How to run
 
 ```bash
-python word_guessing_game.py
+python Hangman.py
 ```
